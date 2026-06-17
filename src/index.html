@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Avatar 3D - brique jarvis</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <canvas id="avatar-canvas"></canvas>
+
+  <div id="hud">
+    <div id="status">Chargement...</div>
+
+    <!-- Panneau de test : permet de declencher visemes/emotions sans jarvis -->
+    <div id="test-panel">
+      <details open>
+        <summary>Emotions</summary>
+        <div class="row" id="emotion-buttons"></div>
+      </details>
+      <details>
+        <summary>Visemes (clic = pulse 0.3s)</summary>
+        <div class="row" id="viseme-buttons"></div>
+      </details>
+      <details>
+        <summary>Fiche avatar (test mapper)</summary>
+        <div class="row">
+          <button data-sheet="brune">Brune yeux verts</button>
+          <button data-sheet="blonde">Blonde yeux bleus</button>
+          <button data-sheet="reset">Reset</button>
+        </div>
+      </details>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.log
+# Le VRM de test n'est pas versionne (binaire lourd) : voir public/models/README.md
+public/models/*.vrm
